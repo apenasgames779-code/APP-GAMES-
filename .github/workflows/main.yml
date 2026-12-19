@@ -2,9 +2,12 @@ android-debug-apk.yml
 
 name: Android Debug APK
 
-on:
+name: Android Debug APK
+
+'on':
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
 
 jobs:
