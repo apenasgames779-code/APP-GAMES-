@@ -3,9 +3,10 @@ android-debug-apk.yml
 name: Android Debug APK
 
 
+
 name: Android Debug APK
 
-on:
+'on':
   push:
     branches:
       - main
@@ -17,7 +18,6 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
       - name: Baixar codigo
         uses: actions/checkout@v4
